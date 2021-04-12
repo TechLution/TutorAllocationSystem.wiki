@@ -6,3 +6,6 @@
 
 # N-Tier Diagram
 ![Copy of N tier](https://user-images.githubusercontent.com/66670747/114358603-600de600-9b73-11eb-8a13-e489f4876f31.png)
+
+# ERD
+![WhatsApp Image 2021-04-07 at 13 56 13](https://user-images.githubusercontent.com/66670747/114372942-65bef800-9b82-11eb-8653-54bfbc321e5c.jpeg)
