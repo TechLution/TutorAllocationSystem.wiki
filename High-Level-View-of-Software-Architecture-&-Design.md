@@ -1,7 +1,7 @@
-###Sprint 2
+# Sprint 2
 
-##Summary
-#Architecture Views
+## Summary
+### Architecture Views
 
 1.Logical View (Module/Subsystem Views)
 a. State Diagram
@@ -17,7 +17,7 @@ b. Sequence Diagram
 4. Physical View (Allocation Views)
 a. Deployment Diagram
 
-#Software Design
+### Software Design
 1. Functional Requirements
 2. Non-functional requirements
 3. On-screen appearance requirements
