@@ -1,3 +1,34 @@
+# Sprint 3
+
+As an admin, I want to create courses, so that I can receive tutor applications for the course.
+-	Create course button on dashboard
+-	Create course form
+-	Connect button to database
+
+As an admin, I want to view details about applicants, so that I am able to make changes according to the details.
+-	Connect dashboard to view applicant form
+-	Connect view applicant form to the database
+-	Dropdown menu for status
+
+As an admin, I want to have a dropdown option available for each course, so that I am able to update the applications according to the needs at the time.
+-	Create dropdown (3 dots)
+-	Create and connect email template that sends all approved applicants an offer with expiration date
+-	Create and connect email template that gets sent to all applicants
+-	Create edit course button and form
+-	Connect edit course form to database
+
+As an applicant, I want to accept or reject an offer, so that the admin knows whether or not I will become a tutor.
+-	Create automatic unique link to accept offer
+-	Create automatic unique link to reject offer
+-	Create email that gets sent confirming choice; accept or reject
+-	Update status on acceptance link
+-	Update status on rejection link
+
+As an admin, I want to edit the required students, so that I am able to accommodate an increase in students by increasing the number of tutors.
+-	Create button that uses popup to update number of tutors required
+
+
+
 # Sprint 2
 
 # Summary
