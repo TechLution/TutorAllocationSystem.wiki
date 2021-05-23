@@ -1,32 +1,145 @@
 # Sprint 3
 
-As an admin, I want to create courses, so that I can receive tutor applications for the course.
-- Create course button on dashboard (tarryn)
-- Create course form (tarryn)
-- Connect button to database (Tshenolo)
+## Logical View (Module/Subsystem Views)
 
-As an admin, I want to view details about applicants, so that I am able to make changes according to the details.
-- Connect dashboard to view applicant form (mbali)
-- Connect view applicant form to the database (mbali)
-- Dropdown menu for status (mbali)
+### State Diagram
 
-As an admin, I want to have a dropdown option available for each course, so that I am able to update the applications according to the needs at the time.
-- Create dropdown (3 dots) (Emmanuel)
-- Create and connect email template that sends all approved applicants an offer with expiration date (benefactor)
-- Create automatic unique link to accept/reject offer (benefactor)
-- Create and connect email template that gets sent to all applicants (benefactor)
+![State Diagram](https://user-images.githubusercontent.com/66670747/117550728-20d39780-b042-11eb-8a99-ef8a5893e787.png)
 
-As an applicant, I want to accept or reject an offer, so that the admin knows whether or not I will become a tutor.
-- Create email that gets sent confirming choice; accept or reject (martin)
-- Update status on link click (martin)
+### Class Diagram
 
-As an admin, I want to edit the course, so that I am able to accommodate an increase in students by increasing the number of tutors.
-- Create button that uses popup to update number of tutors required (Emmanuel)
-- Create edit course button and form (Frans)
-- Connect edit course form to database (Bruce)
+![Class diagram](https://user-images.githubusercontent.com/66670747/117550774-62fcd900-b042-11eb-9cbb-5ee115347a5b.png)
+
+
+## Development View
+
+### Component Diagram
+
+![Component Diagram](https://user-images.githubusercontent.com/66670747/117551442-4ebadb00-b046-11eb-9066-f7420c7faea1.png)
 
 
 
+## Process View (Component and Connector Views)
+
+### Activity Diagram
+
+![Activity Diagram Admin](https://user-images.githubusercontent.com/66670747/117552080-b292d300-b049-11eb-8c61-7b8681ddd662.png)
+
+
+![Activity Diagram (1)](https://user-images.githubusercontent.com/66670747/117552081-b4f52d00-b049-11eb-8bac-a8693b7a3bfd.png)
+
+
+### Sequence Diagram
+
+![Sequence Diagram Applicant](https://user-images.githubusercontent.com/66670747/117553133-00aad500-b050-11eb-99b2-af843b17f9bc.png)
+
+
+![Sequence Diagram Admin](https://user-images.githubusercontent.com/66670747/117553312-22588c00-b051-11eb-8011-af83876b533a.png)
+
+
+## Physical View (Allocation Views)
+
+### Deployment Diagram
+
+<img width="618" alt="Screenshot 2021-05-08 at 23 07 44" src="https://user-images.githubusercontent.com/66670747/117553488-3a7cdb00-b052-11eb-9fe0-f1b94e4956d5.png">
+
+## Software Design
+
+### 1. Functional Requirements
+
+An admin may create many courses.
+A course may have many applications.
+An applicant may make many applications.
+Bulk emails to be sent for offers and general communication.
+The dashboard must allow the dragging and dropping of applications.
+Acceptance of an offer must be done via the link on the email.
+No more than 2 courses per semester for the applicant.
+The system must allocate the top applications into the appropriate courses.
+The system will indicate the applicant's acceptance with green, pending applications in orange, all in grey if not selected or before offers sent and declined applications in red.
+A thick black line will indicate the separation of successful applications from unsuccessful applications.
+
+### 2. Non-functional requirements according to URPS+
+
+**Usability**: Users are assumed to have a fair knowledge of how to use an interface such as this, however tips and popups will be provided to further aid them. The average time required to complete user goals, how many tasks the user can complete without any help, and the number of error-free transactions completed. It helps users to understand the system interface, buttons and heading. Understand the simplicity of the interface, buttons, titles, etc. The number of attempts a user needs to complete a particular task. Untrained and non-English speakers should be able to use the product.
+
+**Reliability**: Recoverability; when any updates fail, the database update process must roll back all related updates. Passwords to be encrypted and application results to be communicated via university email to avoid malicious actions by others.
+
+**Performance**: A website should have enough capacity to handle at least 100,000 users to affect its performance. If users using LTE mobile connection to visit the website should not load the homepage for more than 2 seconds.
+
+**Supportability**: Adaptability; the software should be portable. So moving from one operating system to another doesn't cause any problems. The support for the project may only be valid for the year, 2021, unless otherwise agreed upon at a future date.
+
+**Constraints**:
+
+ Implementation
+* Web Application
+* Programming Languages: CSS, HTML, JavaScript, Php
+* Functional as a web page on mobile phones, tablets and computers
+* Time, in general, is a constraint to every project as there are deadlines to meet. Approaching deadlines need to be adhered 
+to. The amount of time available in delivering the desired solution is currently under scrutiny due to the state of the 
+nation.
+
+ Operational
+* Hardware: Processor (CPU) with 2 gigahertz (GHz) frequency or above. A minimum of 2 GB of RAM. Monitor Resolution 1024 X 768 or higher. Internet Connection Broadband (high-speed) Internet connection with a speed of 4 Mbps or higher
+* Software
+* Legal: The University of the Witwatersrand owns the intellectual property of whatever we make during this project. Our Client will get a free license to use the software, but we may not sell it according to the agreement with Wits.
+
+### 3. On-screen appearance requirements
+
+**Login**
+
+![login](https://user-images.githubusercontent.com/66670747/117553820-effc5e00-b053-11eb-961d-2d621bfacbd4.jpeg)
+
+**Create Application**
+
+![create-application](https://user-images.githubusercontent.com/66670747/117553818-ee329a80-b053-11eb-824a-4783f5b5cffe.jpeg)
+
+**Dashboard**
+
+<img width="957" alt="Screenshot 2021-05-08 at 23 30 30" src="https://user-images.githubusercontent.com/66670747/117554039-677ebd00-b055-11eb-8330-d79588e8d727.png">
+
+**Create Course**
+
+<img width="670" alt="Screenshot 2021-05-23 at 11 48 05" src="https://user-images.githubusercontent.com/66670747/119255576-d95e1700-bbbc-11eb-97fc-b06362cf8c82.png">
+
+**Edit Course**
+
+<img width="675" alt="Screenshot 2021-05-23 at 11 49 40" src="https://user-images.githubusercontent.com/66670747/119255603-fb579980-bbbc-11eb-8d5f-eef4587f0c83.png">
+
+**View Applicant**
+
+<img width="669" alt="Screenshot 2021-05-23 at 11 52 55" src="https://user-images.githubusercontent.com/66670747/119255687-6e611000-bbbd-11eb-9420-abc4136ba134.png">
+
+
+### 4. Acceptance tests
+
+ * Create Course
+
+_(As an admin, I want to create courses, so that I can receive tutor applications for the course.)_
+
+ _When the course name, course code, minimum mark required and tutors required is entered then the application will be submitted on the click of submit._
+ _When an input field is left empty an error message will be displayed._
+
+
+_(As an admin, I want to view details about applicants, so that I am able to make changes according to the details.)_
+
+ _When a valid application status is selected then the application can be updated._
+
+_(As an admin, I want to have a dropdown option available for each course, so that I am able to update the applications according to the needs at the time.)_
+
+ _When I select the three dots above the course a dropdown menu appears displaying the option to edit course, email applicants and to send an offer._
+
+
+_(As an applicant, I want to accept or reject an offer, so that the admin knows whether or not I will become a tutor.)_
+
+ _When I click on the accept link I am redirected to a page displaying successful._
+ _When I click on the reject link I am redirected to a page displaying successful._
+ _When I click a link after the due date an error is displayed._
+
+
+_(As an admin, I want to edit the course, so that I am able to accommodate an increase in students by increasing the number of tutors._)
+
+ _When the course name, course code, minimum mark required and tutors required is entered then the application will be submitted on the click of submit._
+ _When an input field is left empty an error message will be displayed._
 
 
 
