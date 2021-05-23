@@ -8,7 +8,7 @@
 
 ### Class Diagram
 
-![Class diagram](https://user-images.githubusercontent.com/66670747/117550774-62fcd900-b042-11eb-9cbb-5ee115347a5b.png)
+![Class Diagram (1)](https://user-images.githubusercontent.com/66670747/119256353-91d98a00-bbc0-11eb-882f-89dbecd0a927.png)
 
 
 ## Development View
