@@ -33,8 +33,11 @@
 
 ![Sequence Diagram Applicant](https://user-images.githubusercontent.com/66670747/117553133-00aad500-b050-11eb-99b2-af843b17f9bc.png)
 
+Create Application Diagram
 
 ![Sequence Diagram Admin](https://user-images.githubusercontent.com/66670747/117553312-22588c00-b051-11eb-8011-af83876b533a.png)
+
+Dashboard Diagram
 
 
 ## Physical View (Allocation Views)
@@ -119,22 +122,27 @@ _(As an admin, I want to create courses, so that I can receive tutor application
  _When the course name, course code, minimum mark required and tutors required is entered then the application will be submitted on the click of submit._
  _When an input field is left empty an error message will be displayed._
 
+ * View Applicant
 
 _(As an admin, I want to view details about applicants, so that I am able to make changes according to the details.)_
 
  _When a valid application status is selected then the application can be updated._
 
+ * Dashboard Dropdown
+
 _(As an admin, I want to have a dropdown option available for each course, so that I am able to update the applications according to the needs at the time.)_
 
  _When I select the three dots above the course a dropdown menu appears displaying the option to edit course, email applicants and to send an offer._
 
+ * Accept/Reject Offer
 
 _(As an applicant, I want to accept or reject an offer, so that the admin knows whether or not I will become a tutor.)_
 
  _When I click on the accept link I am redirected to a page displaying successful._
  _When I click on the reject link I am redirected to a page displaying successful._
  _When I click a link after the due date an error is displayed._
-
+ 
+ * Edit Course
 
 _(As an admin, I want to edit the course, so that I am able to accommodate an increase in students by increasing the number of tutors._)
 
